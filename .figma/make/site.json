@@ -1,0 +1,17 @@
+{
+  "title": "BrainBox",
+  "description": "BrainBox is a employee training and development app designed to empower organizations to nurture talent, foster growth, and drive success. With its intuitive interface and comprehensive features, BrainBox revolutionizes the way companies manage training programs and upskill their workforce.",
+  "robots": {
+    "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

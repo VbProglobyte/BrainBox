@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-body: "DM Sans", sans-serif;
+  --font-display: "Manrope", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.brain-sticker {
+  filter:
+    drop-shadow(0 0 1px #fff)
+    drop-shadow(0 0 1px #fff)
+    drop-shadow(0 4px 5px rgba(13, 19, 50, 0.22));
+}
+
+.welcome-brain {
+  animation: brain-bob 3.4s ease-in-out infinite;
+}
+
+.reaction-orbit {
+  position: absolute;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: #27315f;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  font-size: 20px;
+  animation: reaction-float 3s ease-in-out infinite;
+}
+
+.reaction-orbit-one {
+  left: -36px;
+  top: 30px;
+}
+
+.reaction-orbit-two {
+  right: -28px;
+  top: 2px;
+  animation-delay: -1s;
+}
+
+.reaction-orbit-three {
+  bottom: -15px;
+  right: -15px;
+  animation-delay: -2s;
+}
+
+@keyframes brain-bob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes reaction-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-8px) scale(1.05); }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-brain,
+  .reaction-orbit {
+    animation: none;
+  }
+}
